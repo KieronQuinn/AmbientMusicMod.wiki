@@ -36,7 +36,7 @@ The best way to do this is via APKMirror, a safe site providing mirrors of offic
 
 ![image](https://user-images.githubusercontent.com/3430869/174440092-a6011573-b950-4ef1-b47d-fcf4bea95ef1.png)
 
-5. Once the build has been downloaded, install it with the [APKmirror app](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod). Yon the screen before installing, you should see the dynamic feature `split_sound_search_fingerprinter_split.apk`. If you do not, stop and restart as the build you have downloaded does not contain the required sound search split.
+5. Once the build has been downloaded, install it with the [APKmirror app](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod). On the screen before installing, you should see the dynamic feature `split_sound_search_fingerprinter_split.apk`. If you do not, stop and restart as the build you have downloaded does not contain the required sound search split.
 
 [[https://user-images.githubusercontent.com/3430869/174440300-c858d03c-29a3-47db-9ad9-45796f3cfc10.png|width=300px]]
 
