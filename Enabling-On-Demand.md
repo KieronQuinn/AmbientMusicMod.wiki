@@ -1,0 +1,47 @@
+Enabling On Demand for Ambient Music Mod requires a few steps, and has a few requirements:
+- Your device must be running Android 12 or above
+- It must already have the system-defined Music Recognition service pointing to the Google App, or be rooted with Magisk to allow the use of the Magisk overlay module to set the value (see below)
+- A specific variant of the Google App is required (see below) 
+
+## Music Recognition Service
+
+If you see this message in Ambient Music Mod, then you need to install the Magisk overlay to enable On Demand:
+
+[[https://user-images.githubusercontent.com/3430869/174439690-a310beca-e3f2-47a8-bed1-b2ca702e4bb7.png|width=250px]]
+
+This requires root, and Magisk installed. You can get the Magisk module from <here (TODO)>, install it as you would any other module and reboot.
+
+## Google App
+
+If you see this message in Ambient Music Mod, then you need to install the right variant of the Google App:
+
+[[https://user-images.githubusercontent.com/3430869/174439765-ba07d067-9adc-4ca8-8dc9-6a3fd5f88ede.png|width=250px]]
+
+The best way to do this is via APKMirror, a safe site providing mirrors of official, unmodified APKs. 
+
+1. Navigate to https://www.apkmirror.com/apk/google-inc/google-search/
+
+2. Locate and select the newest version of the Google app, it may not always be at the top. You *may* be able to use beta builds, but those do not always have the required variant mirrored
+
+[[https://user-images.githubusercontent.com/3430869/174439868-3acff039-118c-4bbe-b508-401755f73c78.png|width=250px]]
+
+3. Scroll down to the Download section, and locate the build ending in `.29`. If, like the first screenshot below, it is not labelled with `BUNDLE`, then stop and return to step two. Find the newest version that contains a build ending in `.29` that is a bundle. If it is labelled with `BUNDLE`, as in the second screenshot below, continue to step 4.
+
+[[https://user-images.githubusercontent.com/3430869/174439973-83f93380-e1d6-455f-9916-3b79ea058dd8.png|width=600px]]
+
+[[https://user-images.githubusercontent.com/3430869/174440190-e9c10477-ec6d-4e03-a336-5f77a170185f.png|width=600px]]
+
+
+4. Select the build you found above, and click the DOWNLOAD APK BUNDLE button. Do NOT use the DOWNLOAD APK button, we need the bundle:
+
+![image](https://user-images.githubusercontent.com/3430869/174440092-a6011573-b950-4ef1-b47d-fcf4bea95ef1.png)
+
+5. Once the build has been downloaded, install it with the [APKmirror app](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod). Yon the screen before installing, you should see the dynamic feature `split_sound_search_fingerprinter_split.apk`. If you do not, stop and restart as the build you have downloaded does not contain the required sound search split.
+
+[[https://user-images.githubusercontent.com/3430869/174440300-c858d03c-29a3-47db-9ad9-45796f3cfc10.png|width=300px]]
+
+6. After the APK has installed, setup is complete and you will be able to enable On Demand in Ambient Music Mod. Please be aware that you will need to repeat these steps every time the Google App automatically updates, since it will not update to the newest version with the split on its own. **I highly recommend disabling automatic updates for the Google App**, and simply updating the Google App manually to the latest version with the split when you require.
+
+
+
+ 
