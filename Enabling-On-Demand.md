@@ -9,7 +9,7 @@ If you see this message in Ambient Music Mod, then you need to install the Magis
 
 [[https://user-images.githubusercontent.com/3430869/174439690-a310beca-e3f2-47a8-bed1-b2ca702e4bb7.png|width=250px]]
 
-This requires root, and Magisk installed. You can get the Magisk module from <here (TODO)>, install it as you would any other module and reboot.
+This requires root, and Magisk installed. You can get the Magisk module from [here](https://github.com/KieronQuinn/AmbientMusicMod/releases/download/2.0/OnDemandOverlay.zip), install it as you would any other module and reboot.
 
 ## Google App
 
