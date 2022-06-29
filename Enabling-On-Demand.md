@@ -15,7 +15,7 @@ If you are rooted, there are two options:
 
 Option A **(Recommended)**:
 
-- Download the Magisk OnDemandOverlay module from [here](https://github.com/KieronQuinn/AmbientMusicMod/releases/download/2.0.3/OnDemandOverlay-v1.1.zip), install it as you would any other module and reboot.
+- Download the Magisk OnDemandOverlay module from [here](https://github.com/KieronQuinn/AmbientMusicMod/releases/download/2.0.4/OnDemandOverlay-v1.2.zip), install it as you would any other module and reboot.
 
 > **Please note**: On some devices (particularly Samsung devices with OneUI), this has been known to cause a boot loop. If this happens, boot into Magisk safe mode (usually by holding volume down during boot), and uninstall the module. You can then use Option B instead.
 
