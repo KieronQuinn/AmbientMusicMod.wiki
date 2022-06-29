@@ -1,6 +1,6 @@
 Enabling On Demand for Ambient Music Mod requires a few steps, and has a few requirements:
 - Your device must be running Android 12 or above
-- It must already have the system-defined Music Recognition service pointing to the Google App, or be rooted with Magisk to allow the use of the Magisk overlay module to set the value (see below)
+- It must already have the system-defined Music Recognition service pointing to the Google App, or be rooted with Magisk to follow the setup steps below
 - A specific variant of the Google App is required (see below) 
 
 ## Music Recognition Service
