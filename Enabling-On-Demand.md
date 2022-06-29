@@ -5,11 +5,25 @@ Enabling On Demand for Ambient Music Mod requires a few steps, and has a few req
 
 ## Music Recognition Service
 
-If you see this message in Ambient Music Mod, then you need to install the Magisk overlay to enable On Demand:
+If you see this message in Ambient Music Mod:
 
 [[https://user-images.githubusercontent.com/3430869/174439690-a310beca-e3f2-47a8-bed1-b2ca702e4bb7.png|width=250px]]
 
-This requires root, and Magisk installed. You can get the Magisk module from [here](https://github.com/KieronQuinn/AmbientMusicMod/releases/download/2.0.3/OnDemandOverlay-v1.1.zip), install it as you would any other module and reboot.
+Then you need to make your firmware compatible. **Your device must be rooted to do this**. 
+
+If you are rooted, there are two options:
+
+Option A **(Recommended)**:
+
+- Download the Magisk OnDemandOverlay module from [here](https://github.com/KieronQuinn/AmbientMusicMod/releases/download/2.0.3/OnDemandOverlay-v1.1.zip), install it as you would any other module and reboot.
+
+> **Please note**: On some devices (particularly Samsung devices with OneUI), this has been known to cause a boot loop. If this happens, boot into Magisk safe mode (usually by holding volume down during boot), and uninstall the module. You can then use Option B instead.
+
+Option B:
+
+- Start Shizuku as root, or install [Sui](https://github.com/RikkaApps/Sui). Ambient Music Mod will then bypass the requirement for the overlay.
+
+> **Please note**: Due to system limitations, when using Option B, the audio sent to Assistant for recognition is from the same microphone as that used for on-device recognitions, but it does not have a gain or any other fixes applied to it. Since Assistant is doing the recognition, it is not possible to resolve any audio quality issues or playback the audio to test it when using this method.
 
 ## Google App
 
