@@ -11,7 +11,7 @@ External Access allows other apps, such as Tasker, to interact with Ambient Musi
 
 > External Access settings are not included in backups, you must re-set the values yourself after restoring a backup.
 
-On this page, examples will be shown for Tasker with the Access Token option enabled. For other apps, use the same `action` an `extra` key of `token`, with the `value` of your access token; without the Access Token option enabled, simply omit the extra. Click an image to expand it.
+On this page, examples will be shown for Tasker with the Access Token option enabled. For other apps, use the same `action` and `extra` key of `token`, with the `value` of your access token; without the Access Token option enabled, simply omit the extra. Click an image to expand it.
   
 ## Enable Now Playing ##
 
