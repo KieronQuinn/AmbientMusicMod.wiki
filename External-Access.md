@@ -43,7 +43,7 @@ Replace `your-token` with your Access Token as required, for example `token:sEft
 
 ## Toggle Now Playing Enabled/Disabled ##
 
-Enables Now Playing if it is disables, disables it if it is enabled.
+Enables Now Playing if it is disabled, disables it if it is enabled.
 
 Action: `com.kieronquinn.app.ambientmusicmod.action.TOGGLE`
 
