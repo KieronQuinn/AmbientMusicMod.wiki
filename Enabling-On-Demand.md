@@ -37,24 +37,31 @@ The best way to do this is via APKMirror, a safe site providing mirrors of offic
 
 2. Locate and select the newest version of the Google app, it may not always be at the top. You *may* be able to use beta builds, but those do not always have the required variant mirrored
 
-[[https://user-images.githubusercontent.com/3430869/174439868-3acff039-118c-4bbe-b508-401755f73c78.png|width=250px]]
+![image](https://github.com/user-attachments/assets/bc03dfaa-d299-4099-8dca-0fec18d1bd87)
 
-3. Scroll down to the Download section, and locate the build ending in `.29`. If, like the first screenshot below, it is not labelled with `BUNDLE`, then stop and return to step two. Find the newest version that contains a build ending in `.29` that is a bundle. If it is labelled with `BUNDLE`, as in the second screenshot below, continue to step 4.
+3. Scroll down to the Download section, and locate the build containing `.sa`. If, like the first screenshot below, it is not labelled with `BUNDLE`, then stop and return to step two. Find the newest version that contains a build containing `.sa` that is a bundle. If it is labelled with `BUNDLE`, as in the second screenshot below, continue to step 4.
 
-[[https://user-images.githubusercontent.com/3430869/174439973-83f93380-e1d6-455f-9916-3b79ea058dd8.png|width=600px]]
+![image](https://github.com/user-attachments/assets/aadd889e-f6aa-4edf-8f43-09a10b3d7409)
 
-[[https://user-images.githubusercontent.com/3430869/174440190-e9c10477-ec6d-4e03-a336-5f77a170185f.png|width=600px]]
+![image](https://github.com/user-attachments/assets/e1104b26-16ca-401c-b520-d823442b2d19)
 
+4. Select the build you found above, and click the "What's inside this APK bundle" button below the download button
 
-4. Select the build you found above, and click the DOWNLOAD APK BUNDLE button. Do NOT use the DOWNLOAD APK button, we need the bundle:
+5. In the dialog that opens, check that the dynamic feature called "sound_search_fingerprinter_split" is present. If it is not, return to step 3 and continue checking older builds until you find one where it is present:
 
-![image](https://user-images.githubusercontent.com/3430869/174440092-a6011573-b950-4ef1-b47d-fcf4bea95ef1.png)
+![image](https://github.com/user-attachments/assets/5fe3dd68-e7f8-4f24-8a13-204754df029d)
 
-5. Once the build has been downloaded, install it with the [APKmirror app](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod) or [SAI](https://play.google.com/store/apps/details?id=com.aefyr.sai). On the screen before installing, you should see the dynamic feature `split_sound_search_fingerprinter_split.apk`. If you do not, stop and restart as the build you have downloaded does not contain the required sound search split.
+> **Note:** The MD5 hash and size do not need to match, this line just needs to be present.
 
-[[https://user-images.githubusercontent.com/3430869/174440300-c858d03c-29a3-47db-9ad9-45796f3cfc10.png|width=300px]]
+5. Click the DOWNLOAD APK BUNDLE button. Do NOT use the DOWNLOAD APK button, we need the bundle:
 
-6. After the APK has installed, setup is complete and you will be able to enable On Demand in Ambient Music Mod. Please be aware that you will need to repeat these steps every time the Google App automatically updates, since it will not update to the newest version with the split on its own. **I highly recommend disabling automatic updates for the Google App**, and simply updating the Google App manually to the latest version with the split when you require.
+[[https://user-images.githubusercontent.com/3430869/174440092-a6011573-b950-4ef1-b47d-fcf4bea95ef1.png|width=250px]]
+
+6. Once the build has been downloaded, install it with the [APKmirror app](https://play.google.com/store/apps/details?id=com.apkmirror.helper.prod) or [SAI](https://github.com/Aefyr/SAI). On the screen before installing, you should see the dynamic feature `split_sound_search_fingerprinter_split.apk`. If you do not, stop and restart as the build you have downloaded does not contain the required sound search split.
+
+[[https://i.imgur.com/HWMcyOF.png|width=300px]]
+
+7. After the APK has installed, setup is complete and you will be able to enable On Demand in Ambient Music Mod. Please be aware that you will need to repeat these steps every time the Google App automatically updates, since it will not update to the newest version with the split on its own. **I highly recommend disabling automatic updates for the Google App**, and simply updating the Google App manually to the latest version with the split when you require.
 
 
 
